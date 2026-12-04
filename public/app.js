@@ -11,7 +11,7 @@ const mensajeError = document.getElementById('mensaje-error');
 
 // Regla de negocio: el contador muestra SOLO las tareas pendientes (no completadas)
 function contarPendientes() {
-  return tareas.filter(t => !t.completada).length;
+  return tareas.length;
 }
 
 function textoContador(n) {
