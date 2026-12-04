@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Gestor de Tareas</h1>
+    <form id="form-tarea">
+      <input id="input-tarea" type="text" placeholder="¿Qué hay que hacer?" aria-label="Nueva tarea" autocomplete="off">
+      <button type="submit">Agregar</button>
+    </form>
+    <p id="mensaje-error" class="error" role="alert" hidden></p>
+
+    <nav class="filtros" aria-label="Filtros">
+      <button type="button" data-filtro="todas" class="activo">Todas</button>
+      <button type="button" data-filtro="pendientes">Pendientes</button>
+      <button type="button" data-filtro="completadas">Completadas</button>
+    </nav>
+
+    <ul id="lista-tareas" aria-label="Lista de tareas"></ul>
+
+    <footer>
+      <span id="contador" data-testid="contador">0 tareas pendientes</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

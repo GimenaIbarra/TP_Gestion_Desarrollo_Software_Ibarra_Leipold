@@ -1,0 +1,15 @@
+{
+  "name": "gestor-tareas-ci",
+  "version": "1.0.0",
+  "description": "SPA mínima de lista de tareas con tests E2E de Playwright y CI en GitHub Actions",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0"
+  }
+}
